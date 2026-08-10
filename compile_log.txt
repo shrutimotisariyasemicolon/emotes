@@ -1,0 +1,79 @@
+﻿Downloading https://services.gradle.org/distributions/gradle-9.5.0-bin.zip
+.............10%.............20%..............30%.............40%.............50%..............60%.............70%..............80%.............90%.............100%
+
+Welcome to Gradle 9.5.0!
+
+Here are the highlights of this release:
+ - Task provenance in reports and failure messages
+ - Type-safe accessors for precompiled Kotlin Settings plugins
+
+For more details see https://docs.gradle.org/9.5.0/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as no cached configuration is available for tasks: :app:compileDebugKotlin
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:processDebugGoogleServices UP-TO-DATE
+> Task :app:injectCrashlyticsMappingFileIdDebug UP-TO-DATE
+> Task :mysdk:preBuild UP-TO-DATE
+> Task :app:injectCrashlyticsVersionControlInfoDebug UP-TO-DATE
+> Task :mysdk:preDebugBuild UP-TO-DATE
+> Task :mysdk:generateDebugResources UP-TO-DATE
+> Task :mysdk:packageDebugResources UP-TO-DATE
+> Task :mysdk:processDebugNavigationResources UP-TO-DATE
+> Task :app:generateDebugResources
+> Task :app:dataBindingMergeDependencyArtifactsDebug
+> Task :app:processDebugNavigationResources
+> Task :app:mergeDebugResources
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :mysdk:javaPreCompileDebug UP-TO-DATE
+> Task :mysdk:parseDebugLocalResources UP-TO-DATE
+> Task :mysdk:generateDebugRFile UP-TO-DATE
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :mysdk:compileDebugKotlin
+> Task :mysdk:compileDebugKotlin UP-TO-DATE
+> Task :mysdk:compileDebugJavaWithJavac UP-TO-DATE
+> Task :mysdk:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug
+> Task :app:compileDebugKotlin
+
+gradlew.bat : e: 
+file:///E:/Vishvas/Android%20Project/SS-089-FFEMLT/app/src/main/java/com/example/emoteslab/SplashActivity.kt:348:37 
+Unresolved reference 'ln_try_again'.
+At C:\Users\Semicolon\AppData\Local\Temp\ps-script-43b5b013-a6c3-4f88-93a5-4fb513072308.ps1:10 char:248
++ ... 89-FFEMLT"; & .\gradlew.bat :app:compileDebugKotlin --no-daemon 2>&1  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (e: file:///E:/V...'ln_try_again'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+e: 
+file:///E:/Vishvas/Android%20Project/SS-089-FFEMLT/app/src/main/java/com/example/emoteslab/TipDetailActivity.kt:46:59 
+Unresolved reference 'spacing_12'.
+e: file:///E:/Vishvas/Android%20Project/SS-089-FFEMLT/app/src/main/java/com/example/emoteslab/TipListActivity.kt:29:59 
+Unresolved reference 'spacing_12'.
+e: file:///E:/Vishvas/Android%20Project/SS-089-FFEMLT/app/src/main/java/com/example/emoteslab/ads/ListNativeAdHelper.kt
+:96:22 Unresolved reference 'include_native_ad_container'.
+e: file:///E:/Vishvas/Android%20Project/SS-089-FFEMLT/app/src/main/java/com/example/emoteslab/ads/ListNativeAdHelper.kt
+:159:22 Unresolved reference 'include_native_ad_container'.
+> Task :app:compileDebugKotlin FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin' (registered by plugin 'com.android.internal.application').
+> A failure occurred while executing 
+org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 10m 27s
+21 actionable tasks: 8 executed, 13 up-to-date
+Configuration cache entry stored.

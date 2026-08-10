@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:name=".adutlis.MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EmotesLab"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.EmotesLab.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".HomeActivity" android:exported="false" />
+        <activity android:name=".GetStartedActivity" android:exported="false" />
+        <activity android:name=".FffToolsActivity" android:exported="false" />
+        <activity android:name=".SkinToolsActivity" android:exported="false" />
+        <activity android:name=".TileGridActivity" android:exported="false" />
+        <activity android:name=".TipListActivity" android:exported="false" />
+        <activity android:name=".TipDetailActivity" android:exported="false" />
+        <activity android:name=".BeginnersTipsActivity" android:exported="false" />
+        <activity android:name=".CalculatorTypesActivity" android:exported="false" />
+        <activity android:name=".DiamondCalculatorActivity" android:exported="false" />
+        <activity android:name=".ImageDetailActivity" android:exported="false" />
+        <activity android:name=".MapLocationsActivity" android:exported="false" />
+        <activity android:name=".SelectLevelActivity" android:exported="false" />
+        <activity android:name=".SelectCategoryActivity" android:exported="false" />
+        <activity android:name=".SelectModeActivity" android:exported="false" />
+        <activity android:name=".SelectRankActivity" android:exported="false" />
+        <activity android:name=".EmoteDetailActivity" android:exported="false" />
+
+        <service
+            android:name=".adutlis.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".adutlis.NotificationClickTrackingActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <receiver
+            android:name=".adutlis.NotificationDismissReceiver"
+            android:exported="false" />
+
+        <!-- Google sample AdMob App ID until production ID is set. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713" />
+
+        <meta-data
+            android:name="com.google.android.gms.ads.AD_MANAGER_APP"
+            android:value="true" />
+
+    </application>
+
+</manifest>

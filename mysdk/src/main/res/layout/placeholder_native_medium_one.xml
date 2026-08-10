@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:id="@+id/lineads"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/llline_full1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_weight="1"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+
+        android:visibility="visible">
+
+       <!-- <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Ad's Loading..."
+            android:textColor="@color/white"
+            android:textSize="@dimen/_11ssp" />-->
+
+        <com.facebook.shimmer.ShimmerFrameLayout
+            android:id="@+id/shimmer_view_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center"
+
+            app:shimmer_auto_start="true"
+            app:shimmer_base_color="@color/black"
+            app:shimmer_duration="1700"
+            app:shimmer_highlight_alpha="0.6"
+            app:shimmer_highlight_color="@color/black">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:id="@+id/ln_mainview"
+                android:layout_height="wrap_content"
+                android:background="@drawable/placement_bg"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/img_banner"
+                        android:layout_width="@dimen/_102sdp"
+                        android:layout_height="@dimen/_102sdp"
+                        android:layout_gravity="center"
+                        android:visibility="gone"
+                        android:layout_marginHorizontal="@dimen/_9sdp"
+                        android:layout_marginVertical="@dimen/_3sdp"
+                        android:scaleType="fitXY" />
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginVertical="@dimen/_4sdp"
+                        android:layout_marginHorizontal="@dimen/_9sdp"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:layout_marginRight="@dimen/_8sdp"
+                            android:layout_weight="1"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/img_logo"
+                                android:layout_width="@dimen/_39sdp"
+                                android:layout_height="@dimen/_39sdp"
+                                android:visibility="visible"
+                                android:layout_gravity="center"
+                                android:adjustViewBounds="true" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_gravity="center"
+                                android:orientation="vertical">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:gravity="end"
+                                    android:layout_height="wrap_content">
+
+                                    <TextView
+                                        android:id="@+id/tv_adlabel"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="match_parent"
+                                        android:background="@drawable/ads_button"
+                                        android:paddingHorizontal="@dimen/_4sdp"
+                                        android:paddingVertical="@dimen/_4sdp"
+                                        android:text=""
+                                        android:backgroundTint="@color/bg_color"
+                                        android:textColor="@color/white"
+                                        android:textSize="@dimen/_7ssp"
+                                        android:textStyle="bold" />
+
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/tv_appname"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:lines="1"
+                                    android:layout_marginTop="@dimen/_5sdp"
+                                    android:text=""
+                                    android:textColor="@color/white"
+                                    android:textSize="@dimen/_13ssp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tv_desc"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_marginTop="@dimen/_3sdp"
+                                    android:maxLines="2"
+                                    android:text="                                                                                           "
+                                    android:textColor="@color/white"
+                                    android:textSize="@dimen/_9ssp"
+                                    android:visibility="visible" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!--<Button
+                    android:id="@+id/btn_install"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:layout_marginHorizontal="@dimen/_9sdp"
+                    android:layout_marginBottom="@dimen/_5sdp"
+                    android:background="@drawable/ads_button"
+                    android:gravity="center"
+                    android:singleLine="true"
+                    android:text="play now"
+                    android:textColor="#fff"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />-->
+
+
+                <TextView
+                    android:id="@+id/btn_install"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_9sdp"
+                    android:paddingVertical="@dimen/_9sdp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:layout_marginBottom="@dimen/_5sdp"
+                    android:backgroundTint="@color/bg_color"
+                    android:background="@drawable/ads_button"
+
+                    android:gravity="center"
+                    android:singleLine="true"
+                    android:text=""
+                    android:textColor="#fff"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </com.facebook.shimmer.ShimmerFrameLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llnative_full1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="center"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone" />
+
+</LinearLayout>
+
+

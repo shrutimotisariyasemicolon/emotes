@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701704584880",
+    "project_id": "ss-089-ffemlt",
+    "storage_bucket": "ss-089-ffemlt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701704584880:android:f3dcdb3f58bbc0a64cc575",
+        "android_client_info": {
+          "package_name": "com.example.emoteslab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdegdigyvzLhiDr2oxmULGmBecciTAxTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

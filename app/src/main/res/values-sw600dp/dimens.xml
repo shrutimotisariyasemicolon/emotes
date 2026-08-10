@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding_h">24dp</dimen>
+    <dimen name="screen_padding_v">24dp</dimen>
+    <dimen name="home_grid_gap">16dp</dimen>
+
+    <dimen name="top_bar_height">64dp</dimen>
+    <dimen name="top_bar_title_size">24sp</dimen>
+    <dimen name="toolbar_back_size">28dp</dimen>
+    <dimen name="toolbar_diamond_size">40dp</dimen>
+    <dimen name="screen_title_size">22sp</dimen>
+    <dimen name="screen_desc_size">15sp</dimen>
+    <dimen name="screen_desc_padding_h">48dp</dimen>
+
+    <dimen name="splash_logo_size">280dp</dimen>
+    <dimen name="splash_brand_width">360dp</dimen>
+    <dimen name="splash_brand_height">70dp</dimen>
+    <dimen name="splash_title_height">36dp</dimen>
+    <dimen name="splash_title_size">48sp</dimen>
+    <dimen name="splash_tagline_size">14sp</dimen>
+    <dimen name="splash_tagline_gap">10dp</dimen>
+    <dimen name="splash_line_width">96dp</dimen>
+    <dimen name="splash_line_height">2dp</dimen>
+    <dimen name="splash_line_gap">10dp</dimen>
+    <dimen name="splash_app_name_size">48sp</dimen>
+    <dimen name="splash_brand_padding_bottom">48dp</dimen>
+    <dimen name="splash_progress_gap">24dp</dimen>
+    <dimen name="splash_progress_height">8dp</dimen>
+    <dimen name="splash_progress_margin_horizontal">72dp</dimen>
+    <dimen name="splash_progress_margin_bottom">14dp</dimen>
+    <dimen name="splash_ads_notice_text_size">14sp</dimen>
+
+    <dimen name="select_card_padding">20dp</dimen>
+    <dimen name="select_card_title_size">20sp</dimen>
+    <dimen name="select_card_subtitle_size">14sp</dimen>
+    <dimen name="select_star_size">20dp</dimen>
+
+    <dimen name="level_chip_height">76dp</dimen>
+    <dimen name="level_chip_text_size">22sp</dimen>
+
+    <dimen name="emote_detail_card_width">280dp</dimen>
+    <dimen name="emote_detail_desc_size">16sp</dimen>
+    <dimen name="emote_detail_desc_padding_h">64dp</dimen>
+    <dimen name="tip_icon_size">48dp</dimen>
+    <dimen name="map_detail_size">360dp</dimen>
+    <dimen name="map_detail_radius">24dp</dimen>
+    <dimen name="map_detail_overlay_height">64dp</dimen>
+    <dimen name="map_detail_title_size">18sp</dimen>
+</resources>

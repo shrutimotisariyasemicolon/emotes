@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+
+    android:background="@color/white"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/ln_loadingprogress"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_14sdp"
+            android:fontFamily="@font/googlesans_regular"
+            android:includeFontPadding="false"
+            android:text="Loading AD!"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_11ssp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#331DD6FF"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginHorizontal="@dimen/_9sdp"/>
+
+        <TextView
+            android:id="@+id/txt_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_9sdp"
+            android:includeFontPadding="false"
+            android:text="Full screen AD will appear"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_10ssp" />
+
+        <ProgressBar
+            android:layout_width="@dimen/_31sdp"
+            android:layout_height="@dimen/_31sdp"
+            android:layout_marginBottom="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_9sdp"
+            android:indeterminateTint="@color/main_color"
+            />
+
+    </LinearLayout>
+
+
+</LinearLayout>
+
+

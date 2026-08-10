@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/ad_bg"
+    android:id="@+id/ln_mainview"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            android:layout_marginVertical="@dimen/_8sdp">
+
+<!--            <ImageView-->
+<!--                android:id="@+id/img_banner"-->
+<!--                android:layout_width="@dimen/_60sdp"-->
+<!--                android:layout_height="@dimen/_75sdp"-->
+<!--                android:layout_gravity="center" />-->
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/img_banner"
+                android:layout_width="@dimen/_60sdp"
+                android:layout_height="@dimen/_75sdp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+
+
+                app:shapeAppearanceOverlay="@style/RoundedImage" />
+
+
+            <TextView
+                android:id="@+id/tv_adlabel"
+                android:layout_width="@dimen/_18sdp"
+                android:layout_height="@dimen/_18sdp"
+
+                android:background="@drawable/ads_button2"
+                android:gravity="center"
+                android:text="Ad"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_7ssp"
+              />
+
+        </RelativeLayout>
+
+
+        <ImageView
+            android:id="@+id/img_logo"
+            android:layout_width="@dimen/_39sdp"
+            android:layout_height="@dimen/_39sdp"
+            android:layout_gravity="center"
+            android:adjustViewBounds="true"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginVertical="@dimen/_4sdp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_marginEnd="@dimen/_8sdp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_weight="1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center">
+
+
+                        <TextView
+                            android:id="@+id/tv_appname"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/googlesans_bold"
+                            android:includeFontPadding="false"
+                            android:singleLine="true"
+                            android:text="Play &amp; Win Coins Daily."
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10ssp"
+                          />
+
+                        <TextView
+                            android:id="@+id/tv_desc"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:fontFamily="@font/googlesans_regular"
+                            android:layout_weight="1"
+                            android:maxLines="2"
+                            android:text="T20 Quiz Khelo aur Jeeto coins. No install required."
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_8ssp"
+                            android:visibility="visible" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btn_install"
+                        android:layout_width="@dimen/_51sdp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:background="@drawable/ads_button"
+                        android:gravity="center"
+                        android:fontFamily="@font/googlesans_bold"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:paddingVertical="@dimen/_8sdp"
+                        android:text="Install"
+                        android:includeFontPadding="false"
+                        android:textColor="#fff"
+                        android:maxLines="1"
+                        android:textSize="@dimen/_12ssp"
+                      />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btn_install_top"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_9sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_marginBottom="@dimen/_5sdp"
+                android:background="@drawable/ads_button"
+                android:gravity="center"
+                android:fontFamily="@font/googlesans_regular"
+                android:paddingVertical="@dimen/_9sdp"
+                android:singleLine="true"
+                android:text="play now"
+                android:textColor="#fff"
+                android:textSize="@dimen/_13ssp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
+
+
+

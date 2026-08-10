@@ -1,0 +1,32 @@
+---
+description: Use Android AI Operating System as company knowledge base before investigation or implementation
+alwaysApply: true
+---
+
+# Android AI Operating System
+
+Central company knowledge base:
+
+`C:\Users\Semicolon\Downloads\Android-AI-Operating-System`
+
+Before substantive investigation, planning, or implementation:
+
+1. Determine the absolute path of the current workspace.
+2. Read `C:\Users\Semicolon\Downloads\Android-AI-Operating-System\README.md`.
+3. Read `C:\Users\Semicolon\Downloads\Android-AI-Operating-System\project-map.md`.
+4. Resolve the workspace to exactly one mapped folder under `Company-Projects`.
+5. Read only the matching project folder's `README.md` and documentation relevant to the task.
+6. Never inspect, search, index, or load sibling project folders.
+7. If no exact mapping exists or multiple mappings could match, ask the developer instead of guessing.
+8. Treat the knowledge base as read-only unless the developer explicitly requests documentation changes.
+9. Keep universal guidance in `Playbooks` and project-specific knowledge in the owning `Company-Projects\<project>` folder. Never mix them.
+10. Mark unverifiable company knowledge as `UNKNOWN`.
+11. Follow the documentation workflow: Investigation → Report → Review → Approval → Markdown creation.
+12. Never implement advertisements on a Settings screen unless company policy is explicitly changed.
+13. On every company project, before Done on UI / MySDK / splash / onboarding / ads work, run `Playbooks/07_Cross_Project_SDK_UI_Checklist.md` (D-031).
+14. Full-bleed card/banner backgrounds: follow `Playbooks/08_Image_Aspect_Fit_Rule.md`.
+15. Screen work follows `Playbooks/06_Screen_Delivery_Pipeline.md` — Human Approval before Implement.
+
+When the developer asks to update knowledge, write only to the owning project folder (or Playbooks for universal rules). Do not invent company facts.
+
+The knowledge base guides work but does not override the developer's current request.

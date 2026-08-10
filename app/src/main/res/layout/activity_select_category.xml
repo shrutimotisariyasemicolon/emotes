@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_select_category"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".SelectCategoryActivity">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/include_toolbar_back" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:paddingHorizontal="@dimen/screen_padding_h"
+        android:paddingBottom="@dimen/screen_padding_v">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_24"
+                android:gravity="center_horizontal"
+                android:lineSpacingExtra="@dimen/spacing_4"
+                android:paddingHorizontal="@dimen/spacing_8"
+                android:text="@string/select_category_desc"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/screen_desc_size" />
+
+            <include
+                android:id="@+id/row_pro"
+                layout="@layout/include_category_row" />
+
+            <LinearLayout
+                android:id="@+id/ll_ad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_12"
+                android:layout_marginBottom="@dimen/spacing_12"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <include layout="@layout/placeholder_native_large" />
+            </LinearLayout>
+
+            <include
+                android:id="@+id/row_mix"
+                layout="@layout/include_category_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <include
+                android:id="@+id/row_casual"
+                layout="@layout/include_category_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_16" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

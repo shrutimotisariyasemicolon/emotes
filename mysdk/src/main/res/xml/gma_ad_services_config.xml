@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ad-services-config>
+    <!--
+        Google Mobile Ads configuration
+        Delay app measurement for better performance
+    -->
+    <delay-app-measurement-init>true</delay-app-measurement-init>
+
+    <!--
+        Optimize ad loading
+        Set to true for better startup performance
+    -->
+    <optimize-initialization>true</optimize-initialization>
+
+    <!--
+        Optimize ad loading timing
+        Recommended for splash screens
+    -->
+    <optimize-ad-loading>true</optimize-ad-loading>
+</ad-services-config>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="main_color">#7444FF</color>
+
+    <color name="bg_color">#232323</color>
+    <color name="text_color">@android:color/black</color>
+
+    <color name="base_asset_text_color">#7f7f7f</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="statusbarcolor">#7444FF</color>
+    <color name="blue_font">#7444FF</color>
+
+    <color name="colorWhite">#ffffffff</color>
+    <color name="stockeCard">#73FFFFFF</color>
+    <color name="lightTransparent">#73FFFFFF</color>
+</resources>

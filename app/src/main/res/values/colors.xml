@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_primary">#FF000000</color>
+    <color name="bg_screen">#FF0A0E14</color>
+    <color name="bg_surface">#FF0D0D0D</color>
+    <color name="accent_cyan">#FF00E5FF</color>
+    <color name="accent_cyan_dark">#FF00B8CC</color>
+    <color name="splash_lab">#FF00F4FA</color>
+    <color name="splash_line_cyan">#FF00F1EF</color>
+    <color name="brand_accent">#FFD3815D</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_muted">#FF8E8E93</color>
+    <color name="select_card_fill">#FF162235</color>
+    <color name="select_card_stroke">#FF3D78F6</color>
+    <color name="top_bar_bg">#FF0A0E14</color>
+    <color name="calc_basic">#FF4FA8D8</color>
+    <color name="calc_normal">#FFE06BA8</color>
+    <color name="calc_advance">#FF8B6AD8</color>
+    <color name="exit_dialog_bg">#FF0E1116</color>
+    <color name="exit_dialog_stroke">#FF3D78F6</color>
+    <color name="exit_btn_yes_fill">#FF1A1F2A</color>
+    <color name="exit_btn_yes_stroke">#FF3D78F6</color>
+    <color name="exit_scrim">#99000000</color>
+    <color name="btn_calculate">#FF4FA8D8</color>
+    <color name="calc_btn_start">#FF30B0FA</color>
+    <color name="calc_btn_end">#FF175ADA</color>
+    <color name="calc_input_fill">#FF182332</color>
+    <color name="calc_input_stroke">#4DFFFFFF</color>
+    <color name="input_fill">#FF162235</color>
+</resources>

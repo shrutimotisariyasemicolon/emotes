@@ -1,0 +1,64 @@
+﻿To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:processDebugGoogleServices
+> Task :app:injectCrashlyticsVersionControlInfoDebug
+> Task :mysdk:preBuild UP-TO-DATE
+> Task :mysdk:preDebugBuild UP-TO-DATE
+> Task :app:injectCrashlyticsMappingFileIdDebug
+> Task :mysdk:processDebugNavigationResources
+> Task :app:generateDebugResources
+> Task :mysdk:generateDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:dataBindingMergeDependencyArtifactsDebug
+> Task :mysdk:javaPreCompileDebug
+> Task :mysdk:packageDebugResources
+> Task :mysdk:parseDebugLocalResources
+> Task :mysdk:generateDebugRFile
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :app:mergeDebugResources
+> Task :app:dataBindingGenBaseClassesDebug
+> Task :mysdk:compileDebugKotlin
+
+> Task :mysdk:compileDebugJavaWithJavac
+gradlew.bat : warning: unknown enum constant Mode.LOCAL
+At C:\Users\Semicolon\AppData\Local\Temp\ps-script-3011bdd6-3dbf-4506-99e7-6e4294a44469.ps1:101 char:172
++ ... 89-FFEMLT"; & .\gradlew.bat :app:compileDebugKotlin --no-daemon --rer ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: unknow...tant Mode.LOCAL:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  reason: class file for com.facebook.infer.annotation.Nullsafe$Mode not found
+warning: unknown enum constant Mode.LOCAL
+warning: unknown enum constant Mode.LOCAL
+warning: unknown enum constant Mode.LOCAL
+warning: unknown enum constant Mode.LOCAL
+warning: unknown enum constant Mode.LOCAL
+warning: unknown enum constant Mode.LOCAL
+warning: unknown enum constant Mode.LOCAL
+warning: unknown enum constant Mode.LOCAL
+warning: unknown enum constant Mode.LOCAL
+warning: unknown enum constant Mode.LOCAL
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: E:\Vishvas\Android 
+Project\SS-089-FFEMLT\mysdk\src\main\java\com\addsdemo\mysdk\ADPrefrences\Ads_Listing_Adapter.java uses unchecked or 
+unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+11 warnings
+
+> Task :mysdk:bundleLibCompileToJarDebug
+
+> Task :app:compileDebugKotlin
+w: file:///E:/Vishvas/Android%20Project/SS-089-FFEMLT/app/src/main/java/com/example/emoteslab/SplashActivity.kt:364:33 'fun sdkInitialize(applicationContext: Context, callback: FacebookSdk.InitializeCallback?): Unit' is deprecated.
+w: file:///E:/Vishvas/Android%20Project/SS-089-FFEMLT/app/src/main/java/com/example/emoteslab/SplashActivity.kt:387:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+
+[Incubating] Problems report is available at: file:///E:/Vishvas/Android%20Project/SS-089-FFEMLT/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 22s
+21 actionable tasks: 21 executed
+Configuration cache entry reused.

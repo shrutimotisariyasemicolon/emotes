@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/iv_banner_image"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_39sdp"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:src="@drawable/banner_placed" />
+
+    <TextView
+        android:id="@+id/tv_adlabel"
+        android:layout_width="@dimen/_18sdp"
+        android:layout_height="@dimen/_18sdp"
+        android:layout_margin="@dimen/_5sdp"
+        android:layout_gravity="center"
+        android:background="@drawable/ads_button2"
+        android:fontFamily="@font/googlesans_medium"
+        android:gravity="center"
+        android:text="Ad"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_7ssp"
+        android:textStyle="bold" />
+
+</RelativeLayout>
+
+

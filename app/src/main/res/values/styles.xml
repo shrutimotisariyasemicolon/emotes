@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LevelChip">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">@dimen/level_chip_height</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_select_card</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/level_chip_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+</resources>

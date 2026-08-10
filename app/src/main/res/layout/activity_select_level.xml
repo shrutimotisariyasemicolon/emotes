@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_select_level"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".SelectLevelActivity">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/include_toolbar_back" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:paddingHorizontal="@dimen/screen_padding_h"
+        android:paddingBottom="@dimen/screen_padding_v">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_24"
+                android:gravity="center_horizontal"
+                android:lineSpacingExtra="@dimen/spacing_4"
+                android:paddingHorizontal="@dimen/spacing_8"
+                android:text="@string/select_level_desc"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/screen_desc_size" />
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chip_level_0_25"
+                    style="@style/LevelChip"
+                    android:layout_marginEnd="@dimen/spacing_8"
+                    android:text="@string/level_0_25" />
+
+                <TextView
+                    android:id="@+id/chip_level_26_40"
+                    style="@style/LevelChip"
+                    android:layout_marginStart="@dimen/spacing_8"
+                    android:text="@string/level_26_40" />
+            </LinearLayout>
+
+            <!-- Ad after 1 row -->
+            <LinearLayout
+                android:id="@+id/ll_ad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_12"
+                android:layout_marginBottom="@dimen/spacing_12"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <include layout="@layout/placeholder_native_large" />
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chip_level_41_50"
+                    style="@style/LevelChip"
+                    android:layout_marginEnd="@dimen/spacing_8"
+                    android:text="@string/level_41_50" />
+
+                <TextView
+                    android:id="@+id/chip_level_51_60"
+                    style="@style/LevelChip"
+                    android:layout_marginStart="@dimen/spacing_8"
+                    android:text="@string/level_51_60" />
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_16"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chip_level_61_70"
+                    style="@style/LevelChip"
+                    android:layout_marginEnd="@dimen/spacing_8"
+                    android:text="@string/level_61_70" />
+
+                <TextView
+                    android:id="@+id/chip_level_71_80"
+                    style="@style/LevelChip"
+                    android:layout_marginStart="@dimen/spacing_8"
+                    android:text="@string/level_71_80" />
+            </LinearLayout>
+
+            <!-- Ad after next 2 rows -->
+            <LinearLayout
+                android:id="@+id/ll_ad1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_12"
+                android:layout_marginBottom="@dimen/spacing_12"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <include layout="@layout/placeholder_native_large" />
+            </LinearLayout>
+
+            <!-- Row 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chip_level_80_plus"
+                    style="@style/LevelChip"
+                    android:layout_marginEnd="@dimen/spacing_8"
+                    android:text="@string/level_80_plus" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginStart="@dimen/spacing_8"
+                    android:layout_weight="1" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

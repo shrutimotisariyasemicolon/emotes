@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Emotes Lab</string>
+    <string name="coming_soon">Coming soon</string>
+    <string name="cd_back">Back</string>
+
+    <!-- Home / Get Started -->
+    <string name="home_brand">BOLENZO –</string>
+    <string name="home_brand_suffix">SKIN CONFIG GUIDE</string>
+    <string name="cd_splash_bg">Splash background</string>
+    <string name="cd_app_logo">App logo</string>
+    <string name="splash_title">EMOTES LAB</string>
+    <string name="splash_title_emotes">EMOTES</string>
+    <string name="splash_title_lab">LAB</string>
+    <string name="splash_tagline">FF Skins &amp; Tips</string>
+    <string name="splash_ads_notice">This app may contain ads</string>
+    <string name="cd_home_banner">Let\'s Start — get instant diamonds on game</string>
+    <string name="cd_card_emotes">FFF iEmotes</string>
+    <string name="cd_card_diamond_calculator">Diamond Calculator</string>
+    <string name="cd_card_skin_tools">FFF Skin Tools</string>
+    <string name="cd_card_maps">Maps</string>
+    <string name="cd_card_rank">FFF Rank</string>
+    <string name="cd_card_tips">FFF Tips</string>
+    <string name="cd_card_tips_tricks">Tips and Tricks</string>
+    <string name="cd_card_privacy">Privacy Policy</string>
+    <string name="cd_card_rate">Rate Us</string>
+    <string name="cd_card_share">Share App</string>
+
+    <!-- FFF Tools / Skin Tools -->
+    <string name="fff_tools_title">FFF TOOLS</string>
+    <string name="skin_tools_title">SKIN TOOLS</string>
+    <string name="cd_card_best_emotes">Best iEmotes</string>
+    <string name="cd_card_trending_tips">Trending Tips</string>
+    <string name="cd_weapons_tips">Weapons Tips</string>
+    <string name="cd_characters_tips">Characters Tips</string>
+    <string name="cd_vehicles_tips">Vehicles Tips</string>
+    <string name="cd_exclusive_maps">Exclusive Maps</string>
+    <string name="cd_daily_diamond_tips">Daily Diamond Tips</string>
+    <string name="daily_diamond_tips_title">DAILY DIAMOND TIPS</string>
+    <string name="daily_diamond_tips_body">Learn How To Win Gold And Diamonds In Free Fire You Don\'t Just Want To Win, You Want To Show Off Unique Weapon Skins And Features. To Do This, You Need To Accumulate Gold And Diamonds By Playing Or Paying With Real Money. Due To The Amount Of Options, Events And Menus, Many Of Us May Feel Confused. Discover The Methods Of Winning Gold And Diamonds, And How To Spend Them To Unlock Various Items In The Game. We Have Compiled The 5 Ways To Win Gold And Diamonds, Supported By Images To Help You In The Best Possible Way.\n\nPlay Games We Will Get A Sum Of Gold Just For Participating. So Entering A Game Will Always Be A Good Time Invested. If You Want To Earn More Money, It\'s Good To Practice And Work Hard, As The Game Rewards Survival Time, Final Position, Eliminations And Headshots. In Addition, By Playing Games You Will Be Able To Complete Daily Challenges. There Are A Variety Of Different Challenges, Especially If You Have Purchased Elite Pass (Only Unlocked With Real Money). When You Complete A Challenge, You\'ll Receive One Or More Explosive Medals. The Tasks Are Usually To Play A Certain Number Of Minutes, Use Specific Weapons, Reach A Specific Number Of Eliminations Or End Up In High Positions. Explosive Medals Are Used For The Fire Pass. On This Site, You\'ll Unlock Items As You Get More Medals. If You Purchase Elite Pass, You\'ll Get Better Rewards In The Form Of Gold, Diamonds And Even Skins. Otherwise, You Can Limit Yourself To The Free Pass, But The Rewards Will Be Much Scarcer.\n\nEnter The Game Every Day This Is A Simple And Safe Way To Earn Gold. But In No Case Will We Get Diamonds Just For Entering. The Daily Rewards Always Come Out When You Enter The Game And, As A General Rule, You Will Get 350 Gold Each Week. It\'s A Very Easy Way To Accumulate This Virtual Money, So Try To Get Into Free Fire Every Day.\n\nOpen Free Boxes And Participate In Gold Royale Every Day We\'ll Have A Free Box In The Game Store. To Find This Box, Go To The Normal Section And Click On The Offer Of The Day Section. There Is Also The Famous Luck Royale, Which We Can Access From The Main Menu. There We Test Our Luck. However, You Can Participate In Gold Royale With So-Called Normal Vouchers Or By Spending Gold. If We Only Use Normal Vouchers For Gold Royale, The First Two Rewards For Weekly Spins Usually Contain 100 Gold Coins Each. To Purchase These Rewards, Click On The Red Colored Bags To The Right Of Gold Royale. Finally, You\'ll Sometimes Get Lucky Draw, Which Is Just An Extra Prize The Game Awards At Random. Press One Of The Three Cards And You\'ll Get Another Reward With Minimal Effort. It Usually Gives Little Gold, And It\'s Also Possible To Get Memory Fragments, Among Other Items.</string>
+    <string name="cd_parachute_tips">Parachute Tips</string>
+    <string name="cd_pets_tips">Pets Tips</string>
+
+    <string name="weapons_tips_title">WEAPONS TIPS</string>
+    <string name="characters_tips_title">CHARACTERS TIPS</string>
+    <string name="vehicles_tips_title">VEHICLES TIPS</string>
+    <string name="exclusive_maps_title">EXCLUSIVE MAPS</string>
+    <string name="parachute_tips_title">PARACHUTE TIPS</string>
+    <string name="pets_tips_title">PETS TIPS</string>
+    <string name="trending_tips_title">TRENDING TIPS</string>
+    <string name="beginners_tips_title">BEGINNERS TIPS</string>
+
+    <!-- Select Mode -->
+    <string name="select_mode_title">SELECT MODE</string>
+    <string name="select_mode_desc">Experience Exciting And Varied Gameplay Across Multiple Modes, Each Offering A Unique Challenge. From Intense Ranked Matches To Casual Fun, Choose Your Favorite Mode And Jump Into The Action!</string>
+    <string name="cd_mode_br_ranked">BR Ranked</string>
+    <string name="cd_mode_cs_ranked">CS Ranked</string>
+    <string name="cd_mode_casual">Casual Mode</string>
+    <string name="cd_mode_no_preference">No Preference</string>
+
+    <!-- Select Rank -->
+    <string name="select_rank_title">SELECT RANK</string>
+    <string name="select_rank_desc">Climb The Ranks By Winning Matches And Earning Points. Higher Ranks Unlock Better Rewards And Showcase Your Skill Level!</string>
+    <string name="cd_rank_bronze">Bronze</string>
+    <string name="cd_rank_silver">Silver</string>
+    <string name="cd_rank_gold">Gold</string>
+    <string name="cd_rank_platinum">Platinum</string>
+    <string name="cd_rank_diamond">Diamond</string>
+    <string name="cd_rank_heroic">Heroic</string>
+
+    <!-- Select Player Category -->
+    <string name="select_category_title">SELECT PLAYER CATEGORY</string>
+    <string name="select_category_desc">Identify Your Playstyle! Are You An Aggressive Fighter, A Strategic Planner, Or A Stealthy Survivor? Play Your Way And Dominate The Battlefield!</string>
+    <string name="category_pro">Pro Player</string>
+    <string name="category_mix">Mix Player</string>
+    <string name="category_casual">Casual Player</string>
+    <string name="category_subtitle">Choose Your Player</string>
+
+    <!-- Select ID Level -->
+    <string name="select_level_title">SELECT ID LEVEL</string>
+    <string name="select_level_desc">Progress Through Different Levels To Unlock Rewards, Challenges, And Exclusive In-Game Content. The Higher The Level, The Greater The Perks!</string>
+    <string name="level_0_25">0 - 25</string>
+    <string name="level_26_40">26 - 40</string>
+    <string name="level_41_50">41 - 50</string>
+    <string name="level_51_60">51 - 60</string>
+    <string name="level_61_70">61 - 70</string>
+    <string name="level_71_80">71 - 80</string>
+    <string name="level_80_plus">80++</string>
+
+    <!-- Emotes -->
+    <string name="emotes_title">IEMOTES</string>
+    <string name="emote_street_star">Street Star</string>
+    <string name="emote_street_stare">Street Stare</string>
+    <string name="emote_victory_sip">Victory Sip</string>
+    <string name="emote_boss_lounge">Boss Lounge</string>
+    <string name="emote_tech_reader">Tech Reader</string>
+    <string name="emote_urban_glide">Urban Glide</string>
+    <string name="emote_party_wave">Party Wave</string>
+    <string name="emote_pulse_strike">Pulse Strike</string>
+    <string name="emote_clap_master">Clap Master</string>
+    <string name="emote_ready_move">Ready Move</string>
+    <string name="emote_open_arms">Open Arms</string>
+    <string name="emote_music_flow">Music Flow</string>
+    <string name="emote_rose_honor">Rose Honor</string>
+    <string name="emote_double_peace">Double Peace</string>
+    <string name="emote_cool_sign">Cool Sign</string>
+    <string name="emote_shadow_vibe">Shadow Vibe</string>
+    <string name="emote_sky_kick">Sky Kick</string>
+    <string name="emote_guitar_jam">Guitar Jam</string>
+    <string name="emote_street_star_desc">Street Star Is A Bold Flex Emote. Strike A Confident Pose After A Clutch Win And Let The Lobby Know You Own The Spotlight.</string>
+    <string name="emote_street_stare_desc">Street Stare Locks Eyes With Style. Use This Intense Look Emote To Intimidate Rivals Before The Next Round Starts.</string>
+    <string name="emote_victory_sip_desc">Victory Sip Celebrates Calm Dominance. Take A Cool Sip Animation After Ranking Up Or Closing A Squad Wipe.</string>
+    <string name="emote_boss_lounge_desc">Boss Lounge Shows Pure Swagger. Sit Back Like A Champion And Enjoy The Moment After A High-Kill Match.</string>
+    <string name="emote_tech_reader_desc">Tech Reader Flashes Gadget Energy. Perfect For Players Who Love Smart Plays, Utility, And High-Tech Vibes.</string>
+    <string name="emote_urban_glide_desc">Urban Glide Moves With Smooth City Style. Drop This Emote In Lobbies To Show Clean Movement And Street Flair.</string>
+    <string name="emote_party_wave_desc">Party Wave Is Friendly And Loud. Wave To Teammates Or Rivals And Keep The Match Energy Fun And Upbeat.</string>
+    <string name="emote_pulse_strike_desc">Pulse Strike Hits With Sharp Beat Energy. A Fast Pose Emote Built For Aggressive Players Who Love The Spotlight.</string>
+    <string name="emote_clap_master_desc">Clap Master Delivers Sarcasm Or Respect. Clap After A Close Fight To Praise Skill Or Troll The Lobby.</string>
+    <string name="emote_ready_move_desc">Ready Move Signals You Are Locked In. Use It Before Dropping To Show Your Squad You Are Ready For Action.</string>
+    <string name="emote_open_arms_desc">Open Arms Welcomes The Crowd. A Warm Celebration Emote That Fits Victory Screens And Friendly Lobbies.</string>
+    <string name="emote_music_flow_desc">Music Flow Brings Rhythm To The Match. Groove After A Win And Turn The Lobby Into Your Personal Stage.</string>
+    <string name="emote_rose_honor_desc">Rose Honor Is Elegant And Respectful. Offer A Stylish Tribute Emote After A Fair Fight Or Ranked Climb.</string>
+    <string name="emote_double_peace_desc">Double Peace Keeps Things Chill. Flash Twin Peace Signs To Show Good Sportsmanship After A Tough Round.</string>
+    <string name="emote_cool_sign_desc">Cool Sign Is A Quick Confidence Flex. Throw The Signature Hand Sign When You Want Instant Style Points.</string>
+    <string name="emote_shadow_vibe_desc">Shadow Vibe Feels Dark And Mysterious. Ideal For Stealth Players Who Prefer Low-Key, Night-Themed Flexes.</string>
+    <string name="emote_sky_kick_desc">Sky Kick Launches High-Energy Attitude. Kick Toward The Sky After An Aerial Play Or Surprise Elimination.</string>
+    <string name="emote_guitar_jam_desc">Guitar Jam Rocks The Lobby. Strum A Victory Riff And Celebrate Like A Headliner After A Big Match.</string>
+
+    <!-- Weapons -->
+    <string name="weapon_venomspire">Venomspire</string>
+    <string name="weapon_skytalon">Skytalon</string>
+    <string name="weapon_abyssmaw">Abyssmaw</string>
+    <string name="weapon_prismcoil">Prismcoil</string>
+    <string name="weapon_razorclash">Razorclash</string>
+    <string name="weapon_voidkraken">Voidkraken</string>
+    <string name="weapon_bladeleaf">Bladeleaf</string>
+    <string name="weapon_strikeline">Strikeline</string>
+    <string name="weapon_venomspire_desc">Venomspire Features A Toxic Serpent Finish. Its Green Scale Texture Makes Close-Range Fights Look Dangerous And Bold.</string>
+    <string name="weapon_skytalon_desc">Skytalon Uses A Sharp Aerial Theme. Clean Lines And Bright Accents Make This Skin Ideal For Fast Mid-Range Plays.</string>
+    <string name="weapon_abyssmaw_desc">Abyssmaw Brings Deep-Ocean Aggression. Dark Tones And Fierce Details Suit Players Who Push Hard In Tight Zones.</string>
+    <string name="weapon_prismcoil_desc">Prismcoil Shimmers With Iridescent Scales. This Standout Skin Turns Every Elimination Into A Colorful Flex On Screen.</string>
+    <string name="weapon_razorclash_desc">Razorclash Looks Built For High-Speed Duels. Sleek Edges And Metallic Shine Match Aggressive Spray-And-Move Style.</string>
+    <string name="weapon_voidkraken_desc">Voidkraken Channels Space Horror Energy. Purple Void Details Give Your Loadout A Rare, High-Impact Presence.</string>
+    <string name="weapon_bladeleaf_desc">Bladeleaf Mixes Nature With Precision. Leaf Motifs And Clean Blade Shapes Fit Stealth Rotations And Careful Aim.</string>
+    <string name="weapon_strikeline_desc">Strikeline Keeps A Minimal Racing Look. Straight Graphics And Bold Contrast Highlight Clean Tracking And Control.</string>
+
+    <!-- Characters -->
+    <string name="character_nova">Nova</string>
+    <string name="character_ryden">Ryden</string>
+    <string name="character_haze">Haze</string>
+    <string name="character_ivy">Ivy</string>
+    <string name="character_jax">Jax</string>
+    <string name="character_kaizen">Kaizen</string>
+    <string name="character_luna">Luna</string>
+    <string name="character_leon">Leon</string>
+    <string name="character_nero">Nero</string>
+    <string name="character_theo">Theo</string>
+    <string name="character_orion">Orion</string>
+    <string name="character_takumi">Takumi</string>
+    <string name="character_nova_desc">Nova Is Built For Burst Momentum. Use This Character When You Want Fast Rotations And High-Tempo Ranked Fights.</string>
+    <string name="character_ryden_desc">Ryden Favors Steady Pressure. A Strong Pick For Players Who Hold Angles, Support Squads, And Win Through Consistency.</string>
+    <string name="character_haze_desc">Haze Excels In Soft Cover Plays. Ideal For Smoke Timing, Repositions, And Catching Enemies Off Guard.</string>
+    <string name="character_ivy_desc">Ivy Brings Nature-Touched Utility. Great For Survivors Who Prefer Smart Healing Windows And Controlled Fights.</string>
+    <string name="character_jax_desc">Jax Is A Direct Assault Choice. Push Hot Drops, Force Fights Early, And Keep The Enemy Under Constant Pressure.</string>
+    <string name="character_kaizen_desc">Kaizen Rewards Disciplined Improvement. Perfect For Ranked Grinders Who Focus On Clean Timing And Team Play.</string>
+    <string name="character_luna_desc">Luna Plays With Night Precision. Choose This Character For Calm Aim, Smart Peeks, And Late-Zone Survival.</string>
+    <string name="character_leon_desc">Leon Fits Balanced All-Round Gameplay. Reliable In Both Aggressive Rushes And Defensive Holds With Your Squad.</string>
+    <string name="character_nero_desc">Nero Carries A Dark Tactical Edge. Best For Players Who Flank Quietly And Finish Fights With Sharp Timing.</string>
+    <string name="character_theo_desc">Theo Supports Creative Mid-Fight Switches. Use This Character When Adapting Loadouts And Roles Mid-Match Matters.</string>
+    <string name="character_orion_desc">Orion Suits Long-Range Control. Hold Ridges, Call Rotations, And Keep Your Team Ahead Of The Safe Zone.</string>
+    <string name="character_takumi_desc">Takumi Favors Precision Over Chaos. A Strong Option For Aim-Focused Players Who Win Through Clean Duels.</string>
+
+    <!-- Vehicles -->
+    <string name="vehicle_turbo_racer">Turbo Racer</string>
+    <string name="vehicle_beast_rider">Beast Rider</string>
+    <string name="vehicle_speed_bike">Speed Bike</string>
+    <string name="vehicle_aqua_rover">Aqua Rover</string>
+    <string name="vehicle_combat_cruiser">Combat Cruiser</string>
+    <string name="vehicle_city_rider">City Rider</string>
+    <string name="vehicle_cargo_vanx">Cargo VanX</string>
+    <string name="vehicle_turbo_racer_desc">Turbo Racer Is Built For Rapid Zone Crossings. Use It To Escape Storm Pressure Or Reach Hot Loot First.</string>
+    <string name="vehicle_beast_rider_desc">Beast Rider Looks Tough And Heavy-Duty. Ideal For Loud Rotations When Your Squad Needs Armor-Like Presence.</string>
+    <string name="vehicle_speed_bike_desc">Speed Bike Offers Quick Solo Mobility. Weave Through Open Terrain, Scout Ahead, And Rejoin Your Team Fast.</string>
+    <string name="vehicle_aqua_rover_desc">Aqua Rover Handles Wet Routes With Style. Great For Coastal Rotations And Surprise Approaches Near Water Edges.</string>
+    <string name="vehicle_combat_cruiser_desc">Combat Cruiser Supports Aggressive Team Moves. Roll In Together, Disengage Cleanly, And Control Mid-Map Fights.</string>
+    <string name="vehicle_city_rider_desc">City Rider Fits Urban Map Paths. Navigate Streets And Compounds Quickly While Keeping A Low Visual Profile.</string>
+    <string name="vehicle_cargo_vanx_desc">Cargo VanX Is Made For Squad Travel. Carry Your Team Across Long Distances While Staying Ready For Ambush Exits.</string>
+    <!-- Maps -->
+    <string name="map_nexterra">Nexterra</string>
+    <string name="map_alpine">Alpine</string>
+    <string name="map_purgatory">Purgatory</string>
+    <string name="map_bermuda">Bermuda</string>
+    <string name="map_bermuda_remastered">Bermuda Remastered</string>
+    <string name="map_kalahari">Kalahari</string>
+
+    <string name="loc_intellect_centre">Intellect Centre</string>
+    <string name="loc_twin_bridge">Twin Bridge</string>
+    <string name="loc_mortar_ruins">Mortar Ruins</string>
+    <string name="loc_turbine">Turbine</string>
+    <string name="loc_farmtopia">Farmtopia</string>
+    <string name="loc_zipway">Zipway</string>
+    <string name="loc_rust_town">Rust Town</string>
+    <string name="loc_grav_labs">Grav Labs</string>
+    <string name="loc_deca_square">Deca Square</string>
+
+    <string name="loc_alpine_dock">Dock</string>
+    <string name="loc_alpine_fusion">Fusion</string>
+    <string name="loc_alpine_river_mouth">River Mouth</string>
+    <string name="loc_alpine_snowfall">Snowfall</string>
+    <string name="loc_alpine_vantage">Vantage</string>
+
+    <string name="loc_purgatory_central">Central</string>
+    <string name="loc_purgatory_forge">Forge</string>
+    <string name="loc_purgatory_golf">Golf Course</string>
+    <string name="loc_purgatory_moathouse">Moathouse</string>
+    <string name="loc_purgatory_mt_vilia">Mt Vilia</string>
+    <string name="loc_purgatory_ski_lodge">Ski Lodge</string>
+
+    <string name="loc_bermuda_clock_tower">Clock Tower</string>
+    <string name="loc_bermuda_factory">Factory</string>
+    <string name="loc_bermuda_graveyard">Graveyard</string>
+    <string name="loc_bermuda_mars_electric">Mars Electric</string>
+    <string name="loc_bermuda_peak">Peak</string>
+    <string name="loc_bermuda_rim_nam">Rim Nam Village</string>
+    <string name="loc_bermuda_shipyard">Shipyard</string>
+
+    <string name="loc_br_hanger">Hanger</string>
+    <string name="loc_br_mill">Mill</string>
+    <string name="loc_br_nurek_dam">Nurek Dam</string>
+    <string name="loc_br_observatory">Observatory</string>
+    <string name="loc_br_samurai">Samurai\'s Garden</string>
+    <string name="loc_br_circuit">The Circuit</string>
+
+    <string name="loc_kalahari_command">Command Post</string>
+    <string name="loc_kalahari_confinement">Confinement</string>
+    <string name="loc_kalahari_council">Council Hall</string>
+    <string name="loc_kalahari_mammoth">Mammoth</string>
+    <string name="loc_kalahari_refinery">Refinery</string>
+    <string name="loc_kalahari_santa">Santa Catarina</string>
+    <string name="loc_kalahari_shrines">Shrines</string>
+
+    <!-- Parachutes -->
+    <string name="parachute_blazefury">Blazefury</string>
+    <string name="parachute_glacier_edge">Glacier Edge</string>
+    <string name="parachute_technova">Technova</string>
+    <string name="parachute_voidwalker">Voidwalker</string>
+    <string name="parachute_sandstorm">Sandstorm</string>
+    <string name="parachute_thunderclaw">Thunderclaw</string>
+    <string name="parachute_blazefury_desc">Blazefury Lights Up Your Drop With Flame Style. Open Hot Zones Looking Bold And Ready For Instant Action.</string>
+    <string name="parachute_glacier_edge_desc">Glacier Edge Uses Icy Blue Accents. A Cool Landing Skin For Precise Drops Onto Snowy Or High Ground Spots.</string>
+    <string name="parachute_technova_desc">Technova Brings Futuristic Glow Patterns. Perfect For Players Who Want A High-Tech Look From The First Second.</string>
+    <string name="parachute_voidwalker_desc">Voidwalker Feels Silent And Cosmic. Drift In With Dark Space Vibes Before Setting Up Stealth Rotations.</string>
+    <string name="parachute_sandstorm_desc">Sandstorm Matches Desert Map Energy. Dusty Tones Make Your Descent Fit Dry Biomes And Wide Open Rotations.</string>
+    <string name="parachute_thunderclaw_desc">Thunderclaw Hits With Storm Power. Land Loud, Claim Loot Fast, And Push Nearby Squads With Confidence.</string>
+
+    <!-- Pets -->
+    <string name="pet_shadow_bunny">Shadow Bunny</string>
+    <string name="pet_rocko">Rocko</string>
+    <string name="pet_cyber_panda">Cyber Panda</string>
+    <string name="pet_captain_quack">Captain Quack</string>
+    <string name="pet_draco">Draco</string>
+    <string name="pet_talon">Talon</string>
+    <string name="pet_blaze_wolf">Blaze Wolf</string>
+    <string name="pet_glowbit">Glowbit</string>
+    <string name="pet_sparky">Sparky</string>
+    <string name="pet_night_crow">Night Crow</string>
+    <string name="pet_aqua_puff">Aqua Puff</string>
+    <string name="pet_captain_paws">Captain Paws</string>
+    <string name="pet_shadow_lynx">Shadow Lynx</string>
+    <string name="pet_astro_bot">Astro Bot</string>
+    <string name="pet_med_robot">Neo Droid</string>
+    <string name="pet_flame_spirit">Flame Spirit</string>
+    <string name="pet_mystic_axolotl">Mystic Axolotl</string>
+    <string name="pet_ninja_mouse">Ninja Mouse</string>
+    <string name="pet_phantom_kitune">Phantom Kitsune</string>
+    <string name="pet_frost_horn">Frost Horn</string>
+    <string name="pet_shadow_bunny_desc">Shadow Bunny Adds Cute Stealth Charm. A Dark Rabbit Companion For Players Who Like Quiet Plays With Style.</string>
+    <string name="pet_rocko_desc">Rocko Is A Tough Little Sidekick. Bring Solid Companion Energy Into Ranked Matches And Casual Lobbies Alike.</string>
+    <string name="pet_cyber_panda_desc">Cyber Panda Mixes Soft Looks With Tech Flair. Ideal For Players Who Want A Modern, Standout Pet Presence.</string>
+    <string name="pet_captain_quack_desc">Captain Quack Keeps Matches Light. A Fun Duck Companion That Adds Humor Without Losing Competitive Focus.</string>
+    <string name="pet_draco_desc">Draco Channels Mini-Dragon Power. Show Fierce Personality While You Push Compounds And Claim High Ground.</string>
+    <string name="pet_talon_desc">Talon Feels Sharp And Predatory. Pair This Pet With Aggressive Loadouts And Fast Entry Plays.</string>
+    <string name="pet_blaze_wolf_desc">Blaze Wolf Burns With Pack Energy. A Strong Visual Companion For Squads That Hunt Together All Match.</string>
+    <string name="pet_glowbit_desc">Glowbit Lights Your Path With Soft Neon. A Compact Pet That Fits Night Maps And High-Tech Character Skins.</string>
+    <string name="pet_sparky_desc">Sparky Brings Electric Playfulness. Bounce Into Fights With High Energy And Keep Lobby Spirits Up.</string>
+    <string name="pet_night_crow_desc">Night Crow Watches From The Shadows. Perfect For Stealth Rotations And Players Who Prefer Dark Themes.</string>
+    <string name="pet_aqua_puff_desc">Aqua Puff Floats With Ocean Calm. A Soft Water Pet That Matches Coastal Maps And Relaxed Lobby Vibes.</string>
+    <string name="pet_captain_paws_desc">Captain Paws Leads With Brave Charm. A Loyal Cat Companion Ready For Every Drop And Late-Zone Fight.</string>
+    <string name="pet_shadow_lynx_desc">Shadow Lynx Moves With Silent Precision. Choose This Pet When Speed, Flank Routes, And Surprise Matter Most.</string>
+    <string name="pet_astro_bot_desc">Astro Bot Adds Space Crew Personality. A Futuristic Helper That Complements Sci-Fi Skins And Gadgets.</string>
+    <string name="pet_med_robot_desc">Neo Droid Looks Built For Support Runs. Pair It With Utility Playstyles And Careful Mid-Fight Heals.</string>
+    <string name="pet_flame_spirit_desc">Flame Spirit Glows With Ember Magic. A Fiery Companion For Hot Drops And Aggressive Ranked Climbs.</string>
+    <string name="pet_mystic_axolotl_desc">Mystic Axolotl Feels Rare And Magical. Soft Colors Make This Pet A Unique Flex In Any Lobby.</string>
+    <string name="pet_ninja_mouse_desc">Ninja Mouse Specializes In Tiny Chaos. Quick, Clever, And Perfect For Players Who Love Surprise Plays.</string>
+    <string name="pet_phantom_kitune_desc">Phantom Kitsune Brings Fox Spirit Mystery. A Spectral Companion For Night Fights And Stylish Flanks.</string>
+    <string name="pet_frost_horn_desc">Frost Horn Carries Icy Strength. Use This Cold-Themed Pet To Complete Glacier Or Winter Skin Sets.</string>
+
+    <!-- Tips -->
+    <string name="tip_beginners">Beginners Tips</string>
+    <string name="tip_advance">Advance Tips</string>
+    <string name="tip_top_pro">Top Pro Tips</string>
+    <string name="tip_landing_point">Choose Correct Landing Point</string>
+    <string name="landing_point_body_1">Choosing A Landing Point Is Only The First Step To Victory. Although It May Seem Trivial, It Is Not. Determining Where To Start The Game Correctly. The Important Thing Is To Choose A Place That Is Isolated From Other Players, Very Close To The City, But Not So Close.</string>
+    <string name="landing_point_body_2">So, That Best Option Is To Fall From The Town, Observe Where Other People Fall And Enter To Explore. It Is Very Important That We Dont Expose Ourselves Too Much Before We Dont Have The Proper Equipment, Especially When We Are Everywhere Both Quantity And Quality Are Robbed, There Will Be Players In Many Places.</string>
+    <string name="landing_point_1">Get Device</string>
+    <string name="landing_point_2">Explore Military Sites</string>
+    <string name="landing_point_3">Please Pay Attention To The Safe</string>
+    <string name="landing_point_4">Look At The Mini Map</string>
+    <string name="landing_point_5">Take Cover</string>
+    <string name="landing_point_6">Use The Vehicle Carefully</string>
+
+    <string name="cd_diamond">Diamonds</string>
+    <string name="tips_tricks_title">TIPS &amp; TRICKS</string>
+    <string name="advance_tips_title">ADVANCE TIPS</string>
+    <string name="top_pro_tips_title">TOP PRO TIPS</string>
+    <string name="maps_title">MAPS</string>
+
+    <string name="calculator_types_title">TYPES OF CALCULATORS</string>
+    <string name="calculator_types_desc">This Is A Good App For All Free Fire Fan To Calculate The Number Of Diamond Into Usd. Simply Put The Desired Amount In The Respective Boxes And Click Calculator Button. This App Is Free To Use. We Don\'t Have Any Subscription, In App Purchases Or Whatsoever.</string>
+    <string name="calc_basic">Basic</string>
+    <string name="calc_normal">Normal</string>
+    <string name="calc_advance">Advance</string>
+    <string name="calc_basic_title">BASIC DIAMOND CALCULATORS</string>
+    <string name="calc_normal_title">NORMAL DIAMOND CALCULATORS</string>
+    <string name="calc_advance_title">ADVANCE DIAMOND CALCULATORS</string>
+    <string name="calc_enter_diamond">Enter Diamond Number</string>
+    <string name="calc_result_placeholder">Buying This Much Diamonds Will Cost 0.0000 Dollars</string>
+    <string name="calc_result_format">Buying This Much Diamonds Will Cost %1$s Dollars</string>
+    <string name="calc_calculate_now">Calculate Now</string>
+
+    <string name="rank_bronze_title">Bronze Ranked</string>
+    <string name="rank_silver_title">Silver Ranked</string>
+    <string name="rank_gold_title">Gold Ranked</string>
+    <string name="rank_platinum_title">Platinum Ranked</string>
+    <string name="rank_diamond_title">Diamond Ranked</string>
+    <string name="rank_heroic_title">Heroic Ranked</string>
+    <string name="rank_bronze_desc">Bronze Is The Lowest Rank Level In Free Fire. The Amount Of RP Required To Reach This Rank Level Is 1000 To 1300.</string>
+    <string name="rank_silver_desc">Silver Rank Shows Growing Skill. Keep Winning Matches To Climb Toward Gold And Unlock Better Rewards.</string>
+    <string name="rank_gold_desc">Gold Rank Marks Solid Performance. Consistent wins and smart play push you closer to Platinum.</string>
+    <string name="rank_platinum_desc">Platinum Rank Is For Strong Competitors. Stay focused in ranked matches to reach Diamond.</string>
+    <string name="rank_diamond_desc">Diamond Rank Is Elite Territory. Only dedicated players with high RP maintain this level.</string>
+    <string name="rank_heroic_desc">Heroic Rank Is The Top Tier. It showcases peak skill and the highest rewards in Free Fire.</string>
+
+    <string name="tip_body_landing_point">Choosing A Landing Point Is Only The First Step To Victory. Although It May Seem Trivial, It Is Not. Determining Where To Start The Game Correctly. The Important Thing Is To Choose A Place That Is Isolated From Other Players, Very Close To The City, But Not So Close.\n\nSo, That Best Option Is To Fall From The Town, Observe Where Other People Fall And Enter To Explore. It Is Very Important That We Dont Expose Ourselves Too Much Before We Dont Have The Proper Equipment.</string>
+    <string name="tip_body_get_device">At The Start Of The Match, Prioritize Finding Weapons And Equipment Quickly. Landing Near Buildings With Reliable Loot Helps You Get Device Fast And Survive The Early Fight.</string>
+    <string name="tip_body_military">Explore Military Sites And Towers For High-Tier Loot. These Locations Are Risky But Reward Players Who Clear Them Early And Rotate Smart.</string>
+    <string name="tip_body_safe">Please Pay Attention To The Safe Zone Timer. Rotating Early Keeps You Ahead Of The Storm And Avoids Late-Game Panic Fights.</string>
+    <string name="tip_body_minimap">Look At The Mini Map Often. Track Teammates, Enemies, And Safe Zone Edges So You Never Get Caught Off Guard.</string>
+    <string name="tip_body_cover">Take Cover Behind Terrain And Structures During Gunfights. Peeking Carefully Improves Survival Against Better-Armed Opponents.</string>
+    <string name="tip_body_vehicle">Use The Vehicle Carefully. Vehicles Are Great For Rotation But Loud — Exit Early Near Hot Zones To Avoid Giving Away Your Position.</string>
+
+    <string name="exit_title">Exit</string>
+    <string name="exit_message">Are You Sure, You Want To Exit?</string>
+    <string name="exit_no">NO</string>
+    <string name="exit_yes">YES</string>
+</resources>

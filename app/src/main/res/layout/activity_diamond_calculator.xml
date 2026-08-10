@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_diamond_calculator"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".DiamondCalculatorActivity">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/include_toolbar_back" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:paddingTop="@dimen/spacing_16"
+        android:paddingBottom="@dimen/screen_padding_v">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/screen_padding_h">
+
+            <ImageView
+                android:id="@+id/img_calc_hero"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/calc_hero_height"
+                android:contentDescription="@string/cd_diamond"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_dimond" />
+
+            <LinearLayout
+                android:id="@+id/calc_form"
+                android:layout_width="@dimen/calc_form_width"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_24"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <EditText
+                    android:id="@+id/et_diamond_amount"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/calc_input_height"
+                    android:background="@drawable/bg_calc_input"
+                    android:gravity="center_vertical|start"
+                    android:hint="@string/calc_enter_diamond"
+                    android:importantForAutofill="no"
+                    android:inputType="number"
+                    android:maxLines="1"
+                    android:paddingHorizontal="@dimen/calc_input_padding_h"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_muted"
+                    android:textSize="@dimen/screen_desc_size" />
+
+                <TextView
+                    android:id="@+id/tv_calc_result"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/calc_form_gap"
+                    android:gravity="center"
+                    android:lineSpacingExtra="@dimen/spacing_4"
+                    android:paddingHorizontal="@dimen/spacing_8"
+                    android:text="@string/calc_result_placeholder"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/screen_desc_size" />
+
+                <TextView
+                    android:id="@+id/btn_calculate"
+                    android:layout_width="@dimen/calc_btn_width"
+                    android:layout_height="@dimen/calc_btn_height"
+                    android:layout_marginTop="@dimen/calc_form_gap"
+                    android:background="@drawable/bg_btn_calculate"
+                    android:fontFamily="@font/googlesans_bold"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="@string/calc_calculate_now"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/select_card_title_size" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Sticky native large2 — outside scroll -->
+    <LinearLayout
+        android:id="@+id/ll_ad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <include layout="@layout/placeholder_native_large" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,161 @@
+﻿Drawable PNG Inventory
+Path: E:\Vishvas\Android Project\SS-089-FFEMLT\app\src\main\res\drawable
+Generated: 2026-07-27 09:42:40
+TOTAL: 116
+
+=== ALL PNGs (name | WxH) ===
+ic_bulbe.png | 150x150
+ic_dimond.png | 1200x800
+ic_star.png | 44x42
+img_card_best_emotes.png | 471x510
+img_card_br_ranked.png | 471x510
+img_card_casual_mode.png | 471x510
+img_card_characters_tips.png | 471x510
+img_card_cs_ranked.png | 471x510
+img_card_daily_diamond_tips.png | 471x510
+img_card_diamond_calculat.png | 628x680
+img_card_emotes.png | 628x680
+img_card_exclusive_maps.png | 471x510
+img_card_maps.png | 628x680
+img_card_no_preference.png | 471x510
+img_card_parachute_tips.png | 471x510
+img_card_pets_tips.png | 471x510
+img_card_privacy_policy.png | 628x680
+img_card_rank.png | 628x680
+img_card_rate_us.png | 628x680
+img_card_share_app.png | 628x680
+img_card_skin_tools.png | 628x680
+img_card_skin_tools_second.png | 471x510
+img_card_start_diamon.png | 1312x520
+img_card_tips.png | 628x680
+img_card_tips_tricks.png | 628x680
+img_card_tips_tricks_second.png | 471x510
+img_card_trending_tips.png | 471x510
+img_card_vehicles_tips.png | 471x510
+img_card_weapons_tips.png | 471x510
+img_character_haze.png | 471x510
+img_character_ivy.png | 471x510
+img_character_jax.png | 471x510
+img_character_kaizen.png | 471x510
+img_character_leon.png | 471x510
+img_character_luna.png | 471x510
+img_character_nero.png | 471x510
+img_character_nova.png | 471x510
+img_character_orion.png | 471x510
+img_character_ryden.png | 471x510
+img_character_takumi.png | 471x510
+img_character_theo.png | 471x510
+img_emote_boss_lounge.png | 471x510
+img_emote_clap_master.png | 471x510
+img_emote_cool_sign.png | 471x510
+img_emote_double_peace.png | 471x510
+img_emote_guitar_jam.png | 471x510
+img_emote_music_flow.png | 471x510
+img_emote_open_arms.png | 471x510
+img_emote_party_wave.png | 471x510
+img_emote_pulse_strike.png | 471x510
+img_emote_ready_move.png | 471x510
+img_emote_rose_honor.png | 471x510
+img_emote_shadow_vibe.png | 471x510
+img_emote_sky_kick.png | 471x510
+img_emote_street_star.png | 471x510
+img_emote_street_star_pose.png | 471x510
+img_emote_tech_reader.png | 471x510
+img_emote_urban_glide.png | 471x510
+img_emote_victory_sip.png | 471x510
+img_map_alpine.png | 471x471
+img_map_bermuda.png | 471x471
+img_map_kalahari.png | 471x471
+img_map_nexterra.png | 471x471
+img_map_purgatory.png | 471x471
+img_parachute_blazefury.png | 471x510
+img_parachute_glacier_edge.png | 471x510
+img_parachute_sandstorm.png | 471x510
+img_parachute_technova.png | 471x510
+img_parachute_thunderclaw.png | 471x510
+img_parachute_voidwalker.png | 471x510
+img_pet_aqua_puff.png | 471x510
+img_pet_astro_bot.png | 471x510
+img_pet_blaze_wolf.png | 471x510
+img_pet_captain_paws.png | 471x510
+img_pet_captain_quack.png | 471x510
+img_pet_cyber_panda.png | 471x510
+img_pet_draco.png | 471x510
+img_pet_flame_spirit.png | 471x510
+img_pet_frost_horn.png | 471x510
+img_pet_glowbyte.png | 471x510
+img_pet_mini_droid.png | 471x510
+img_pet_mystic_axolotl.png | 471x510
+img_pet_night_crow.png | 471x510
+img_pet_ninja_mouse.png | 471x510
+img_pet_phantom_kitune.png | 471x510
+img_pet_rocko.png | 471x510
+img_pet_shadow_bunny.png | 471x510
+img_pet_shadow_lynx.png | 471x510
+img_pet_sparky.png | 471x510
+img_pet_talon.png | 471x510
+img_rank_bronze.png | 471x510
+img_rank_diamond.png | 471x510
+img_rank_gold.png | 471x510
+img_rank_heroic.png | 471x510
+img_rank_platinum.png | 471x510
+img_rank_silver.png | 471x510
+img_tip_advanced.png | 471x510
+img_tip_beginners.png | 471x510
+img_tip_top_pro.png | 471x510
+img_vehicle_aqua_rover.png | 471x510
+img_vehicle_beast_rider.png | 471x510
+img_vehicle_cargo_vanx.png | 471x510
+img_vehicle_city_rider.png | 471x510
+img_vehicle_combat_cruiser.png | 471x510
+img_vehicle_speed_bike.png | 471x510
+img_vehicle_turbo_racer.png | 471x510
+img_weapon_abyssmaw.png | 471x510
+img_weapon_bladeleaf.png | 471x510
+img_weapon_prismcoil.png | 471x510
+img_weapon_razorclash.png | 471x510
+img_weapon_skytalon.png | 471x510
+img_weapon_strikeline.png | 471x510
+img_weapon_venomspire.png | 471x510
+img_weapon_voidkraken.png | 471x510
+logo.png | 2048x2048
+splash_bg.png | 1440x3200
+
+=== KEY MATCHES (requested patterns) ===
+-- ic_dimond / ic_diamond --
+ic_dimond.png | 1200x800
+-- img_calc* / *calc* --
+img_card_diamond_calculat.png | 628x680
+-- img_nexterra* / *nexterra* --
+img_map_nexterra.png | 471x471
+-- img_alpine* / *alpine* --
+img_map_alpine.png | 471x471
+-- img_*_dock* / *dock* --
+(none)
+-- img_rank* --
+img_rank_bronze.png | 471x510
+img_rank_diamond.png | 471x510
+img_rank_gold.png | 471x510
+img_rank_heroic.png | 471x510
+img_rank_platinum.png | 471x510
+img_rank_silver.png | 471x510
+-- bermuda --
+img_map_bermuda.png | 471x471
+-- kalahari --
+img_map_kalahari.png | 471x471
+-- intellect --
+(none)
+-- location POI / pin / marker --
+(none)
+-- all map assets (img_map_*) --
+img_map_alpine.png | 471x471
+img_map_bermuda.png | 471x471
+img_map_kalahari.png | 471x471
+img_map_nexterra.png | 471x471
+img_map_purgatory.png | 471x471
+
+=== GROUP COUNTS ===
+maps (img_map_*): 5
+calc: 1
+ranks (img_rank* + rank cards): 9
+ic_* icons: 3

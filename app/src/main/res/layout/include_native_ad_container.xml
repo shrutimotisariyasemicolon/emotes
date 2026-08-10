@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Listing native slot — invisible until helper shows placeholder / load. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/native_ad_margin_top"
+    android:orientation="vertical"
+    android:visibility="invisible">
+
+    <include layout="@layout/placeholder_native_large" />
+</LinearLayout>

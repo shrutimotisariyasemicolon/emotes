@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/brand_bar"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/top_bar_height"
+    android:background="@color/top_bar_bg"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/screen_padding_h">
+
+    <ImageView
+        android:id="@+id/btn_back"
+        android:layout_width="@dimen/toolbar_back_size"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="@dimen/spacing_14"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/cd_back"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_arrow_back"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_brand"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:fontFamily="@font/googlesans_bold"
+        android:gravity="center_vertical"
+        android:includeFontPadding="false"
+        android:text="@string/home_brand"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/screen_title_size" />
+
+    <TextView
+        android:id="@+id/tv_brand_suffix"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/spacing_6"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:fontFamily="@font/googlesans_bold"
+        android:gravity="center_vertical"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:text="@string/home_brand_suffix"
+        android:textColor="@color/brand_accent"
+        android:textSize="@dimen/screen_title_size" />
+
+</LinearLayout>
