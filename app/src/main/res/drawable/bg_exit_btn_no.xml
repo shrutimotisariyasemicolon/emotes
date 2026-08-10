@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
-    <!-- Figma: light #30B0FA bottom-left → dark #175ADA top-right, radius 14 -->
-    <gradient
-        android:angle="45"
-        android:endColor="@color/calc_btn_end"
-        android:startColor="@color/calc_btn_start"
-        android:type="linear" />
+    <solid android:color="@color/exit_btn_no_fill" />
+    <stroke
+        android:width="1.5dp"
+        android:color="@color/exit_btn_no_stroke" />
     <corners android:radius="@dimen/exit_dialog_btn_radius" />
 </shape>

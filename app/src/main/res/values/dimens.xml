@@ -16,9 +16,9 @@
     <dimen name="spacing_40">40dp</dimen>
     <dimen name="spacing_48">48dp</dimen>
 
-    <dimen name="screen_padding_h">16dp</dimen>
-    <dimen name="screen_padding_v">16dp</dimen>
-    <dimen name="home_grid_gap">12dp</dimen>
+    <dimen name="screen_padding_h">20dp</dimen>
+    <dimen name="screen_padding_v">20dp</dimen>
+    <dimen name="home_grid_gap">14dp</dimen>
 
     <dimen name="top_bar_height">65dp</dimen>
     <dimen name="top_bar_title_size">20sp</dimen>
@@ -46,12 +46,22 @@
     <dimen name="splash_progress_margin_bottom">12dp</dimen>
     <dimen name="splash_ads_notice_text_size">12sp</dimen>
 
-    <dimen name="select_card_radius">14dp</dimen>
+    <dimen name="select_card_radius">20dp</dimen>
     <dimen name="select_card_stroke_width">1dp</dimen>
-    <dimen name="select_card_padding">16dp</dimen>
+    <dimen name="select_card_padding">18dp</dimen>
     <dimen name="select_card_title_size">17sp</dimen>
     <dimen name="select_card_subtitle_size">12sp</dimen>
     <dimen name="select_star_size">16dp</dimen>
+
+    <dimen name="tile_radius">22dp</dimen>
+    <dimen name="tile_elevation">5dp</dimen>
+    <dimen name="banner_radius">24dp</dimen>
+
+    <dimen name="settings_icon_chip">48dp</dimen>
+    <dimen name="settings_icon_size">24dp</dimen>
+    <dimen name="settings_title_size">16sp</dimen>
+    <dimen name="settings_subtitle_size">12sp</dimen>
+    <dimen name="settings_chevron_size">22dp</dimen>
 
     <dimen name="level_chip_height">64dp</dimen>
     <dimen name="level_chip_text_size">18sp</dimen>
@@ -68,14 +78,14 @@
     <dimen name="calc_input_height">50dp</dimen>
     <dimen name="calc_btn_width">300dp</dimen>
     <dimen name="calc_btn_height">50dp</dimen>
-    <dimen name="calc_btn_radius">14dp</dimen>
-    <dimen name="calc_input_radius">10dp</dimen>
+    <dimen name="calc_btn_radius">30dp</dimen>
+    <dimen name="calc_input_radius">16dp</dimen>
     <dimen name="calc_input_padding_h">20dp</dimen>
     <dimen name="exit_dialog_width">300dp</dimen>
     <dimen name="exit_dialog_height">199dp</dimen>
-    <dimen name="exit_dialog_radius">20dp</dimen>
+    <dimen name="exit_dialog_radius">28dp</dimen>
     <dimen name="exit_dialog_btn_height">50dp</dimen>
-    <dimen name="exit_dialog_btn_radius">14dp</dimen>
+    <dimen name="exit_dialog_btn_radius">28dp</dimen>
     <dimen name="exit_title_size">26sp</dimen>
     <dimen name="exit_message_size">14sp</dimen>
     <dimen name="exit_btn_text_size">16sp</dimen>

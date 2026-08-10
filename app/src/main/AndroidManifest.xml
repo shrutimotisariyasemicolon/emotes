@@ -30,7 +30,7 @@
         </activity>
 
         <activity android:name=".HomeActivity" android:exported="false" />
-        <activity android:name=".GetStartedActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
         <activity android:name=".FffToolsActivity" android:exported="false" />
         <activity android:name=".SkinToolsActivity" android:exported="false" />
         <activity android:name=".TileGridActivity" android:exported="false" />

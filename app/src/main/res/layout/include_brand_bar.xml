@@ -3,7 +3,7 @@
     android:id="@+id/brand_bar"
     android:layout_width="match_parent"
     android:layout_height="@dimen/top_bar_height"
-    android:background="@color/top_bar_bg"
+    android:background="@drawable/bg_header_gradient"
     android:gravity="center_vertical"
     android:orientation="horizontal"
     android:paddingHorizontal="@dimen/screen_padding_h">
@@ -27,7 +27,7 @@
         android:gravity="center_vertical"
         android:includeFontPadding="false"
         android:text="@string/home_brand"
-        android:textColor="@color/text_primary"
+        android:textColor="@color/text_on_gradient"
         android:textSize="@dimen/screen_title_size" />
 
     <TextView
@@ -42,7 +42,17 @@
         android:includeFontPadding="false"
         android:maxLines="1"
         android:text="@string/home_brand_suffix"
-        android:textColor="@color/brand_accent"
+        android:textColor="@color/text_on_gradient_soft"
         android:textSize="@dimen/screen_title_size" />
+
+    <ImageView
+        android:id="@+id/btn_settings"
+        android:layout_width="@dimen/toolbar_back_size"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/spacing_8"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/cd_settings"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_settings" />
 
 </LinearLayout>

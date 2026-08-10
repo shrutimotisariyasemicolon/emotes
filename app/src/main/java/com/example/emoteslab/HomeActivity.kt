@@ -13,11 +13,11 @@ import androidx.activity.OnBackPressedCallback
 import com.addsdemo.mysdk.utils.UtilsClass
 import com.example.emoteslab.databinding.ActivityHomeBinding
 import com.example.emoteslab.databinding.DialogExitBinding
-import com.example.emoteslab.databinding.IncludeHomeCardBinding
 
 /**
- * Home — SkinLab pattern: 2 mid-scroll natives; feature nav with interstitial;
- * back shows exit dialog (no back interstitial).
+ * Home — all feature views live directly on Home (banner + grid).
+ * Header settings icon opens Settings (Rate Us / Share / Privacy).
+ * Back shows exit dialog (no back interstitial).
  */
 class HomeActivity : BaseActivity() {
 
@@ -33,21 +33,69 @@ class HomeActivity : BaseActivity() {
         showNativeAd(binding.llAd, 0)
         showNativeAd(binding.llAd1, 1)
 
-        bindCard(binding.cardRate, R.drawable.img_card_rate_us, R.string.cd_card_rate) {
-            // Rate Us — store listing not configured yet
-        }
-        bindCard(binding.cardShare, R.drawable.img_card_share_app, R.string.cd_card_share) { shareApp() }
-        bindCard(binding.cardPrivacy, R.drawable.img_card_privacy_policy, R.string.cd_card_privacy) {
-            // Privacy — plain navigation / no interstitial (Settings-style)
+        binding.brandBar.btnSettings.setOnClickListener {
+            UtilsClass.startSpecialActivity(this, Intent(this, SettingsActivity::class.java), false)
         }
 
-        binding.imgBannerLetsStart.setOnClickListener {
-            UtilsClass.startSpecialActivity(
-                this,
-                Intent(this, GetStartedActivity::class.java),
-                false
-            )
-        }
+        val gap = resources.getDimensionPixelSize(R.dimen.home_grid_gap)
+        GridBuilder.fill(
+            this,
+            binding.containerGrid,
+            listOf(
+                TileSpec(R.drawable.img_card_skin_tools, R.string.cd_card_skin_tools, "H,628:680") {
+                    UtilsClass.startSpecialActivity(
+                        this,
+                        Intent(this, FffToolsActivity::class.java),
+                        false
+                    )
+                },
+                TileSpec(R.drawable.img_card_emotes, R.string.cd_card_emotes, "H,628:680") {
+                    UtilsClass.startSpecialActivity(
+                        this,
+                        TileGridActivity.emotesIntent(this),
+                        false
+                    )
+                },
+                TileSpec(R.drawable.img_card_maps, R.string.cd_card_maps, "H,628:680") {
+                    UtilsClass.startSpecialActivity(
+                        this,
+                        TileGridActivity.mapsIntent(this),
+                        false
+                    )
+                },
+                TileSpec(R.drawable.img_card_diamond_calculat, R.string.cd_card_diamond_calculator, "H,628:680") {
+                    UtilsClass.startSpecialActivity(
+                        this,
+                        Intent(this, CalculatorTypesActivity::class.java),
+                        false
+                    )
+                },
+                TileSpec(R.drawable.img_card_tips, R.string.cd_card_tips, "H,628:680") {
+                    UtilsClass.startSpecialActivity(
+                        this,
+                        Intent(this, TipListActivity::class.java),
+                        false
+                    )
+                },
+                TileSpec(R.drawable.img_card_rank, R.string.cd_card_rank, "H,628:680") {
+                    UtilsClass.startSpecialActivity(
+                        this,
+                        Intent(this, SelectRankActivity::class.java),
+                        false
+                    )
+                },
+                TileSpec(R.drawable.img_card_tips_tricks, R.string.cd_card_tips_tricks, "H,628:680") {
+                    UtilsClass.startSpecialActivity(
+                        this,
+                        TipListActivity.tipsTricksIntent(this),
+                        false
+                    )
+                }
+            ),
+            gap,
+            this,
+            insertListAds = true
+        )
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
@@ -92,27 +140,5 @@ class HomeActivity : BaseActivity() {
             finishAffinity()
         }
         dialog.show()
-    }
-
-    private fun bindCard(
-        card: IncludeHomeCardBinding,
-        drawableRes: Int,
-        contentDescriptionRes: Int,
-        onClick: () -> Unit
-    ) {
-        card.imgCard.setImageResource(drawableRes)
-        card.imgCard.contentDescription = getString(contentDescriptionRes)
-        card.imgCard.setOnClickListener { onClick() }
-    }
-
-    private fun shareApp() {
-        val sendIntent = Intent(Intent.ACTION_SEND).apply {
-            type = "text/plain"
-            putExtra(
-                Intent.EXTRA_TEXT,
-                getString(R.string.app_name) + " — https://play.google.com/store/apps/details?id=" + packageName
-            )
-        }
-        startActivity(Intent.createChooser(sendIntent, getString(R.string.cd_card_share)))
     }
 }

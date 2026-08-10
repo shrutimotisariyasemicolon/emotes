@@ -3,7 +3,7 @@
     android:id="@+id/toolbar_back"
     android:layout_width="match_parent"
     android:layout_height="@dimen/top_bar_height"
-    android:background="@color/top_bar_bg"
+    android:background="@drawable/bg_header_gradient"
     android:gravity="center_vertical"
     android:orientation="horizontal"
     android:paddingHorizontal="@dimen/screen_padding_h">
@@ -28,8 +28,7 @@
         android:gravity="center_vertical"
         android:includeFontPadding="false"
         android:maxLines="1"
-        android:textAllCaps="true"
-        android:textColor="@color/text_primary"
+        android:textColor="@color/text_on_gradient"
         android:textSize="@dimen/screen_title_size" />
 
 </LinearLayout>

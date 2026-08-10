@@ -9,7 +9,7 @@
     android:orientation="vertical"
     tools:context=".HomeActivity">
 
-    <!-- Sticky brand header (Rule 19) -->
+    <!-- Sticky gradient brand header with settings -->
     <include
         android:id="@+id/brand_bar"
         layout="@layout/include_brand_bar" />
@@ -31,13 +31,15 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- Let's Start banner — 1312x520 -->
+            <!-- Hero banner -->
             <ImageView
                 android:id="@+id/img_banner_lets_start"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:adjustViewBounds="true"
-                android:background="?attr/selectableItemBackground"
+                android:background="@drawable/bg_banner_rounded"
+                android:clipToOutline="true"
+                android:elevation="@dimen/tile_elevation"
                 android:contentDescription="@string/cd_home_banner"
                 android:scaleType="fitXY"
                 android:src="@drawable/img_card_start_diamon" />
@@ -53,29 +55,13 @@
                 <include layout="@layout/placeholder_native_large" />
             </LinearLayout>
 
-            <!-- Rate Us | Share App — 628x680 -->
+            <!-- Feature grid container -->
             <LinearLayout
+                android:id="@+id/container_grid"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/home_grid_gap"
-                android:orientation="horizontal">
-
-                <include
-                    android:id="@+id/card_rate"
-                    layout="@layout/include_home_card"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="@dimen/spacing_6"
-                    android:layout_weight="1" />
-
-                <include
-                    android:id="@+id/card_share"
-                    layout="@layout/include_home_card"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="@dimen/spacing_6"
-                    android:layout_weight="1" />
-            </LinearLayout>
+                android:orientation="vertical" />
 
             <LinearLayout
                 android:id="@+id/ll_ad1"
@@ -86,28 +72,6 @@
                 android:visibility="gone">
 
                 <include layout="@layout/placeholder_native_large" />
-            </LinearLayout>
-
-            <!-- Privacy Policy left-only -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/home_grid_gap"
-                android:orientation="horizontal">
-
-                <include
-                    android:id="@+id/card_privacy"
-                    layout="@layout/include_home_card"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="@dimen/spacing_6"
-                    android:layout_weight="1" />
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="1dp"
-                    android:layout_marginStart="@dimen/spacing_6"
-                    android:layout_weight="1" />
             </LinearLayout>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

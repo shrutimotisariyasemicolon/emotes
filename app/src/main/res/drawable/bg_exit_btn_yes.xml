@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
-    <solid android:color="@color/exit_btn_yes_fill" />
+    <gradient
+        android:angle="0"
+        android:endColor="@color/exit_btn_yes_stroke"
+        android:startColor="@color/calc_btn_start"
+        android:type="linear" />
     <corners android:radius="@dimen/exit_dialog_btn_radius" />
 </shape>

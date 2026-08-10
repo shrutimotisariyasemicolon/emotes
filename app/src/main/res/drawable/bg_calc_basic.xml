@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
-    <solid android:color="@color/calc_basic" />
+    <gradient
+        android:angle="45"
+        android:endColor="@color/calc_basic"
+        android:startColor="@color/calc_btn_start"
+        android:type="linear" />
     <corners android:radius="@dimen/select_card_radius" />
 </shape>

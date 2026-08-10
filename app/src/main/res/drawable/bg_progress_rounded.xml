@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Pill track + blue gradient fill (clip) — modern splash loader -->
+<!-- Pill track + flame gradient fill (clip) - modern splash loader -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:id="@android:id/background">
         <shape android:shape="rectangle">
@@ -13,8 +13,8 @@
                 <corners android:radius="90dp" />
                 <gradient
                     android:angle="0"
-                    android:endColor="@color/calc_btn_end"
-                    android:startColor="@color/calc_btn_start"
+                    android:endColor="@color/brand_end"
+                    android:startColor="@color/brand_start"
                     android:type="linear" />
             </shape>
         </clip>

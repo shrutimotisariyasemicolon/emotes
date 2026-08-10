@@ -84,7 +84,7 @@
                     android:includeFontPadding="false"
                     android:text="@string/calc_calculate_now"
                     android:textAllCaps="false"
-                    android:textColor="@color/text_primary"
+                    android:textColor="@color/text_on_gradient"
                     android:textSize="@dimen/select_card_title_size" />
             </LinearLayout>
         </LinearLayout>

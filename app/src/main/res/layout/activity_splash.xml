@@ -60,7 +60,7 @@
                     android:layout_marginHorizontal="@dimen/splash_line_gap"
                     android:includeFontPadding="false"
                     android:text="@string/splash_tagline"
-                    android:textColor="@color/text_primary"
+                    android:textColor="@color/splash_text"
                     android:textSize="@dimen/splash_tagline_size"
                     tools:text="FF Skins &amp; Tips" />
 
@@ -92,7 +92,7 @@
             android:gravity="center"
             android:includeFontPadding="false"
             android:text="@string/splash_ads_notice"
-            android:textColor="@color/text_primary"
+            android:textColor="@color/splash_text"
             android:textSize="@dimen/splash_ads_notice_text_size" />
     </LinearLayout>
 </FrameLayout>

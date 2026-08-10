@@ -36,9 +36,9 @@
                 android:id="@+id/card_detail"
                 android:layout_width="@dimen/map_detail_size"
                 android:layout_height="@dimen/map_detail_size"
-                app:cardBackgroundColor="@color/bg_screen"
+                app:cardBackgroundColor="@color/bg_surface"
                 app:cardCornerRadius="@dimen/map_detail_radius"
-                app:cardElevation="0dp"
+                app:cardElevation="@dimen/tile_elevation"
                 app:strokeWidth="0dp">
 
                 <FrameLayout
